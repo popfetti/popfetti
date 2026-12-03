@@ -6,3 +6,5 @@
 <img src="https://media.discordapp.net/attachments/1134722047742853222/1576771457982271638/IMG_2763.png?ex=6b0e225a&is=6b0cd0da&hm=c7f0a710a21d19b8bc79a196b9365cca714c228ad0c17ebcaa7999ea049e165c&format=webp&quality=lossless" width="350">
 
 last word cracker lover ;-; ill be seeing u in 5 days~~
+
+confronting = stalking   i guess 
