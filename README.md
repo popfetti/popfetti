@@ -8,3 +8,6 @@
 last word cracker lover ;-; ill be seeing u in 5 days~~
 
 confronting = stalking   i guess 
+<img src="https://github.com/user-attachments/assets/39dc6027-cf1a-41a3-8a8e-e080e24e6b53" width="350">
+
+this is the avatar shes flexing about btw with her nasti korblox
